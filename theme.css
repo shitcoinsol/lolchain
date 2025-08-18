@@ -1,0 +1,72 @@
+/* Color tokens for bright theme */
+:root {
+  --color-bg: #F8FAFF;
+  --color-surface: #FFFFFF;
+  --color-primary: #3B82F6;
+  --color-primary-ink: #FFFFFF;
+  --color-secondary: #10B981;
+  --color-accent: #F59E0B;
+  --color-text: #0B1220;
+  --color-text-muted: #334155;
+  --color-link: #2563EB;
+  --color-link-visited: #1D4ED8;
+  --color-border: #E5E7EB;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+  --color-success: #10B981;
+  --color-focus: #3B82F6;
+  --btn-bg: var(--color-primary);
+  --btn-fg: var(--color-primary-ink);
+  --btn-bg-hover: #2563EB;
+  --btn-bg-active: #1D4ED8;
+  --btn-bg-disabled: #93C5FD;
+  --btn-fg-disabled: #FFFFFF;
+}
+
+/* Apply global colors */
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Link states */
+a {
+  color: var(--color-link);
+}
+a:visited {
+  color: var(--color-link-visited);
+}
+a:hover {
+  color: var(--color-primary);
+}
+
+/* Generic button styles */
+button, .button {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+}
+button:hover, .button:hover {
+  background: var(--btn-bg-hover);
+}
+button:active, .button:active {
+  background: var(--btn-bg-active);
+}
+button:disabled, .button:disabled {
+  background: var(--btn-bg-disabled);
+  color: var(--btn-fg-disabled);
+}
+
+footer {
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: center; /* balance after removing GitHub button */
+}
+
+::selection {
+  background: #BFDBFE;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
